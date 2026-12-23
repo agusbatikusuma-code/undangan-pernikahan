@@ -16,7 +16,7 @@ const wedding = {
   dateISO: "2026-12-20T09:00:00+08:00",
 
   bank: "1234567890",
-  bankName: "Ayu Lestari",
+  bankName: "I Wayan Agus Bati Kusuma",
 
   mapsUrl: "https://maps.google.com/?q=lokasi+acara+pernikahan"
 };
